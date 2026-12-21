@@ -1,11 +1,11 @@
 {
-  "version": "0.2.7",
-  "notes": "## Öne çıkanlar\n\n- **Toplantı özetleri** Katip, özet talimatlarını seçilen modelin kapasitesine göre kısaltır. Uzun toplantıları bölümler hâlinde işler ve sonuçları birleştirir.\n- **Günlük ajanda** Bugün ekranında sıradaki toplantını, günün programını ve son iki kaydını görebilirsin. Seçtiğin toplantı için “Başlayınca kaydet” seçeneğini açabilirsin.\n- **Kayıt kontrolleri** Kırmızı daireyle kaydı başlatabilir, “Bitir” düğmesiyle kaydedip kapatabilirsin. Başka bir ekrandayken süren kayda tek tıkla dönebilirsin.\n\n## Diğer iyileştirmeler\n\n- Kayıtlar tarihe göre gruplandı. Toplantı saatleri ve takvimden gelen katılımcılar listede görünür.\n- Kayıt alınmamış bir toplantıya ses dosyası ekleyebilirsin.\n- Güncellemeleri erteleyebilir, hazır olduklarında kenar çubuğundan başlatabilirsin.\n- Sürüm notlarına Yardım menüsünden ulaşabilirsin.\n\n## Düzeltilen sorunlar\n\n- Kısa bir toplantıda bile özet için yer kalmamasına yol açan sorun giderildi.\n- Konuşma metninde aynı cümleler sürekli tekrarlandığında özetin yarıda kalma riski azaltıldı.\n- Listenin son satırının kayıt düğmesinin arkasında kalması önlendi.\n- Kayıt sürerken veya özet hazırlanırken güncellemenin Katip’i yeniden başlatması önlendi.",
-  "pub_date": "2026-12-21T12:09:27.261Z",
+  "version": "0.2.8",
+  "notes": "## Öne çıkanlar\n\n- **Takvim bağlantısı** Bugün ekranından veya Ayarlar’dan takvimini bağlayabilir, izni verdikten sonra kullanmak istediğin takvimleri seçebilirsin.\n\n## Düzeltilen sorunlar\n\n- Daha önce bağladığın takvimleri açarken Katip’in yeniden başlatılmasını isteyen hata giderildi.",
+  "pub_date": "2026-12-21T12:42:48.153Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGtXeWVzRy9HVkpxNG9KdmkxeHZEV3czZDZIMUFDSkpBUjNwNXJscFVxa0dodndPcThWRjJlRjFVNXhCTy9ma3J1UnFaU0NzcFRralc0YlZiYS9mSm1qalJIaHBEeEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU0OTY3CWZpbGU6S2F0aXAuYXBwLnRhci5negowaU82WW85aDExbncwWmFvUVBraWdHZ0lzSGIwM01HL1V3N1hoSlhpL0Y4K3piOGZhVlhRbGVIdktuRlo2ajhjaWNZbXMrT3o4aVF3a2RMYzNsV0FEdz09Cg==",
-      "url": "https://katipai.com/releases/stable/0.2.7/Katip.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGtXeWVzRy9HVkxQandRakRFWlBxY1JJanQ0c0JtVEwvZ2c5RU5kV1VNL1V5YmthQzJmV2dIWmFhZVZ0WWR6QlJ1R0x1enVRdDhISHVGNHBEZWYyVjZxQkZZakZZSWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2OTY4CWZpbGU6S2F0aXAuYXBwLnRhci5negpiMzFoZTUxTTRzRzdZa0p6QUROK3VjbU0rRWVZa1c2NXNmajRPOUhHRk1TSWJUcUkyL0JDd3FTSFUrdmRHV1NkQXZDUVVjUHByNTVUN1Yva2JvNHlDUT09Cg==",
+      "url": "https://katipai.com/releases/stable/0.2.8/Katip.app.tar.gz"
     }
   }
 }
