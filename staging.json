@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
-  "notes": "## Öne çıkanlar\n\n- **Takvim bağlantısı** Bugün ekranından veya Ayarlar’dan takvimini bağlayabilir, izni verdikten sonra kullanmak istediğin takvimleri seçebilirsin.\n\n## Düzeltilen sorunlar\n\n- Daha önce bağladığın takvimleri açarken Katip’in yeniden başlatılmasını isteyen hata giderildi.",
-  "pub_date": "2026-12-21T12:41:15.505Z",
+  "version": "0.2.9",
+  "notes": "## Öne çıkanlar\n\n- **Kayıt süresi** Menü çubuğu ve ekranın sağ üstündeki kayıt göstergesi, sessiz anlarda da geçen süreyi her saniye güncelliyor.\n- **Yarıda kalan kayıtlar** Katip beklenmedik şekilde kapanırsa kaydedilmiş sesin kurtarılması iyileştirildi. Kayıt tamamlanırken toplantı notların korunuyor.\n- **Özet düzenleme** Özet hazırlanırken yaptığın değişikliklerin, işlem bittiğinde eski bir sonuçla silinmesi önlendi.\n\n## Diğer iyileştirmeler\n\n- Birden fazla takvimde benzer toplantılar varsa, notların ve katılımcıların yanlış toplantıyla eşleşmesine yol açan sorunlar giderildi.\n- Notlarda ve transkriptte Türkçe sözcükleri ararken eşleşmeler daha doğru vurgulanıyor. Konuşmacı düzeltmeleri seçtiğin sözcüklere uygulanıyor.\n- Canlı transkript güncellemeleri ve takvim aramaları hızlandı. Uzun kayıtları sıkıştırmak için daha az geçici disk alanı gerekiyor.",
+  "pub_date": "2026-12-26T13:06:55.284Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGtXeWVzRy9HVkdZVlFOVjJCWXkxdHFaNTVVNkFQZXl1K2syNHhHeVpyR2lCUWxraXE2UG9wZHhtM2VjYWVOYlhPSU40TXYrYUJvdkQrVVZoSFU5Z01LNEQ1QTF1MmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2ODc1CWZpbGU6S2F0aXAtU3RhZ2luZy5hcHAudGFyLmd6CmgrcEF4K0ovVUlJTTZYQU8zVVpRZ0hBSFFCK0VBWm0xTW5sVUoyaUlTeHhnTHNkWEZOWTFCUDdqZFNrQkpiSWpmdm5nQTJHaTVvYmFtT25qanZWeURRPT0K",
-      "url": "https://katipai.com/releases/staging/0.2.8/Katip-Staging.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGtXeWVzRy9HVlA3WnhEMnhlWS9IVHQxM3hqQ3phSWo4c3pQQnJUeGQvdHUyVnpuS1prb1I4N0RYbXBYc29QdDkydlRBbEFxL0NzQUYxejUvdG5VZU9VZGJYbVd3V3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjkwNDE1CWZpbGU6S2F0aXAtU3RhZ2luZy5hcHAudGFyLmd6CnpEQU9RQWpCN3d3YlRQR21JaEplL0I0c0lJanROeFI4YVk2aXFtWHBLdkMraFI3S01aU0FsSXJTQVVoU2djTThjK2czN0cxTGJ1eHlkMHNISGU3eEN3PT0K",
+      "url": "https://katipai.com/releases/staging/0.2.9/Katip-Staging.app.tar.gz"
     }
   }
 }
