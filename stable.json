@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
-  "notes": "## Öne çıkanlar\n\n- **Takvim bağlantısı** Bugün ekranından veya Ayarlar’dan takvimini bağlayabilir, izni verdikten sonra kullanmak istediğin takvimleri seçebilirsin.\n\n## Düzeltilen sorunlar\n\n- Daha önce bağladığın takvimleri açarken Katip’in yeniden başlatılmasını isteyen hata giderildi.",
-  "pub_date": "2026-12-21T12:42:48.153Z",
+  "version": "0.2.9",
+  "notes": "## Öne çıkanlar\n\n- **Kayıt süresi** Menü çubuğu ve ekranın sağ üstündeki kayıt göstergesi, sessiz anlarda da geçen süreyi her saniye güncelliyor.\n- **Yarıda kalan kayıtlar** Katip beklenmedik şekilde kapanırsa kaydedilmiş sesin kurtarılması iyileştirildi. Kayıt tamamlanırken toplantı notların korunuyor.\n- **Özet düzenleme** Özet hazırlanırken yaptığın değişikliklerin, işlem bittiğinde eski bir sonuçla silinmesi önlendi.\n\n## Diğer iyileştirmeler\n\n- Birden fazla takvimde benzer toplantılar varsa, notların ve katılımcıların yanlış toplantıyla eşleşmesine yol açan sorunlar giderildi.\n- Notlarda ve transkriptte Türkçe sözcükleri ararken eşleşmeler daha doğru vurgulanıyor. Konuşmacı düzeltmeleri seçtiğin sözcüklere uygulanıyor.\n- Canlı transkript güncellemeleri ve takvim aramaları hızlandı. Uzun kayıtları sıkıştırmak için daha az geçici disk alanı gerekiyor.",
+  "pub_date": "2026-12-26T13:12:13.635Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGtXeWVzRy9HVkxQandRakRFWlBxY1JJanQ0c0JtVEwvZ2c5RU5kV1VNL1V5YmthQzJmV2dIWmFhZVZ0WWR6QlJ1R0x1enVRdDhISHVGNHBEZWYyVjZxQkZZakZZSWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2OTY4CWZpbGU6S2F0aXAuYXBwLnRhci5negpiMzFoZTUxTTRzRzdZa0p6QUROK3VjbU0rRWVZa1c2NXNmajRPOUhHRk1TSWJUcUkyL0JDd3FTSFUrdmRHV1NkQXZDUVVjUHByNTVUN1Yva2JvNHlDUT09Cg==",
-      "url": "https://katipai.com/releases/stable/0.2.8/Katip.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGtXeWVzRy9HVkdXaDRIOTk1Tm03SFZpTDFtaVZUeEdnN21panJqUnpUdVJlNUpSYzFJdDNZYXVlYnZnMVBRMGZXYlM0YVR2YnNYaG9PZFh3SUhJeERST0hyMk45dUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjkwNzMzCWZpbGU6S2F0aXAuYXBwLnRhci5negpLWldNQmlzZk1UOUVjOENLZ3U1YzFMU2lqNWtYMzZZenBuaTFCNWlwUFdJM3hzeWJBZ3FHbVpNaVVHc2krQXBrMGhMMW52cG5FMzNSbXF1TDBkRE9BQT09Cg==",
+      "url": "https://katipai.com/releases/stable/0.2.9/Katip.app.tar.gz"
     }
   }
 }
